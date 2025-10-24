@@ -1,0 +1,20 @@
+Virtual Environment
+
+venv/
+*.env
+.env
+
+Django
+
+*.log
+*.pot
+*.pyc
+pycache/
+db.sqlite3
+media/
+static/
+
+IDE
+
+.idea/
+.vscode/
